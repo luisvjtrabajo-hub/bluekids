@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blue Kids Pediatric Dentistry | Sonrisas Brillantes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Quicksand:wght@500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;family=Quicksand:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#5a4300",
+                    "surface-dim": "#d8dadc",
+                    "primary-fixed-dim": "#7bd0ff",
+                    "on-background": "#191c1e",
+                    "on-secondary-container": "#fffbff",
+                    "surface-tint": "#00668a",
+                    "on-secondary-fixed": "#410007",
+                    "secondary-container": "#db313f",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#775a00",
+                    "surface-container-high": "#e6e8ea",
+                    "secondary": "#b7102a",
+                    "inverse-primary": "#7bd0ff",
+                    "secondary-fixed-dim": "#ffb3b1",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e0e3e5",
+                    "on-primary-fixed": "#001e2c",
+                    "primary": "#00668a",
+                    "on-tertiary-fixed": "#251a00",
+                    "surface-container": "#eceef0",
+                    "outline": "#6e7880",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#004c69",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#2d3133",
+                    "primary-container": "#29abe2",
+                    "outline-variant": "#bdc8d0",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#191c1e",
+                    "background": "#f7f9fb",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-bright": "#f7f9fb",
+                    "on-secondary-fixed-variant": "#92001c",
+                    "secondary-fixed": "#ffdad8",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary-fixed-dim": "#f3bf2f",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#c79900",
+                    "surface": "#f7f9fb",
+                    "on-primary-container": "#003b53",
+                    "on-tertiary-container": "#463400",
+                    "primary-fixed": "#c4e7ff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#ffdf98",
+                    "on-surface-variant": "#3e484f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "48px",
+                    "base": "8px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "xl": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Quicksand"],
+                    "body-md": ["Quicksand"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .chunky-button {
+            box-shadow: 0 4px 0 0 rgba(0, 0, 0, 0.1);
+            transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .chunky-button:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 0 rgba(0, 0, 0, 0.1);
+        }
+        .ambient-shadow {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .squishy-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .squishy-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 102, 138, 0.1);
+        }
+        .kids-corner-gradient {
+            background: radial-gradient(circle at top left, #c4e7ff, transparent),
+                        radial-gradient(circle at bottom right, #ffdf98, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface shadow-sm h-20 transition-all duration-300">
+<div class="flex justify-between items-center h-full px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<img alt="Blue Kids Logo" class="h-12 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa0AwRsYIXTLvRBfTbi1rsh_P10e4yjQ33I-BeDpQ8zsND1dOispTEe5Iav6dEQFnnqfCkSjyWaeBOQ2qkovT_JmD8X8D7Q-PHJm2pqi5jYJjVKWI-gB_IvluxqmUT0AUIwScxzKuqp3GCWoLMX8qRytai42tBaKmgpX5z3dki2BAswx1waeFKldtvKi16dS31WG40eVxXYRRKx4eu5KOHtx1e_P1VFMTB9JjHJmDaEUWOxd4dnJoB43viAXBzVbkTBfLMOX1ncdiS"/>
+<span class="font-display-lg text-headline-md text-primary tracking-tighter hidden md:block">Blue Kids</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+<a class="text-primary border-b-2 border-primary pb-1 transition-transform duration-200 hover:scale-105" href="#services">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary transition-transform duration-200 hover:scale-105" href="#about">Nosotros</a>
+<a class="text-on-surface-variant hover:text-primary transition-transform duration-200 hover:scale-105" href="#testimonials">Testimonios</a>
+<a class="text-on-surface-variant hover:text-primary transition-transform duration-200 hover:scale-105" href="#kids-corner">Kids Corner</a>
+</div>
+<button class="chunky-button bg-primary text-on-primary px-8 py-3 rounded-full font-label-md text-label-md hover:scale-105 transition-transform duration-200">
+                Reservar Cita
+            </button>
+</div>
+</nav>
+<main class="pt-20 overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-10">
+
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full grid md:grid-cols-2 gap-xl items-center py-xl">
+<div class="space-y-md text-center md:text-left">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed px-4 py-1 rounded-full text-label-md font-label-md uppercase tracking-widest">Odontología Pediatría Feliz</span>
+<h1 class="font-display-lg text-display-lg md:text-[64px] leading-none text-primary">
+                        ¡Sonrisas <span class="text-secondary">Brillantes</span> y Corazones <span class="text-tertiary-container">Felices</span>!
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Creamos una experiencia dental mágica donde los niños se sienten seguros, valientes y emocionados por su salud bucal.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-md justify-center md:justify-start">
+<button class="chunky-button bg-primary text-on-primary px-xl py-4 rounded-full font-headline-md text-headline-md flex items-center justify-center gap-2">
+                            Reservar Cita
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="chunky-button bg-surface border-2 border-primary text-primary px-xl py-4 rounded-full font-headline-md text-headline-md">
+                            Ver Tour
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 bg-primary-container/20 rounded-[2rem] rotate-3 blur-2xl"></div>
+<div class="relative rounded-[2rem] overflow-hidden border-8 border-white shadow-xl">
+<img alt="Child at dentist" class="w-full h-auto object-cover aspect-[4/5]" src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+</div>
+<!-- Playful Badges -->
+<div class="absolute -top-6 -right-6 bg-tertiary text-on-tertiary p-4 rounded-2xl rotate-12 shadow-lg animate-bounce duration-[3000ms]">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">mood</span>
+<p class="text-xs font-bold">100% Sin Miedo</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-xl bg-white" id="services">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-display-lg text-headline-lg text-primary mb-4">Nuestros Servicios Mágicos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                        Cuidado experto adaptado a cada etapa del crecimiento, desde el primer diente hasta la adolescencia.
+                    </p>
+</div>
+<div class="grid md:grid-cols-3 gap-md">
+<!-- Service 1 -->
+<div class="squishy-card bg-surface-container-low p-8 rounded-[2rem] border border-outline-variant/30 text-center flex flex-col items-center group">
+<div class="w-20 h-20 bg-primary-container/30 rounded-full flex items-center justify-center mb-6 transition-colors group-hover:bg-primary-container">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+</div>
+<h3 class="font-headline-lg text-headline-md text-on-surface mb-4">Limpiezas Suaves</h3>
+<p class="text-on-surface-variant mb-6">Limpiezas profundas con técnicas ultrasónicas sin dolor para mantener esa sonrisa radiante.</p>
+<a class="text-primary font-bold hover:underline" href="#">Saber más →</a>
+</div>
+<!-- Service 2 -->
+<div class="squishy-card bg-surface-container-low p-8 rounded-[2rem] border border-outline-variant/30 text-center flex flex-col items-center group">
+<div class="w-20 h-20 bg-secondary-fixed/50 rounded-full flex items-center justify-center mb-6 transition-colors group-hover:bg-secondary-fixed">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 1;">dentistry</span>
+</div>
+<h3 class="font-headline-lg text-headline-md text-on-surface mb-4">Ortodoncia Divertida</h3>
+<p class="text-on-surface-variant mb-6">Alineación dental moderna con opciones de colores y brackets invisibles para niños y adolescentes.</p>
+<a class="text-secondary font-bold hover:underline" href="#">Saber más →</a>
+</div>
+<!-- Service 3 -->
+<div class="squishy-card bg-surface-container-low p-8 rounded-[2rem] border border-outline-variant/30 text-center flex flex-col items-center group">
+<div class="w-20 h-20 bg-tertiary-fixed/50 rounded-full flex items-center justify-center mb-6 transition-colors group-hover:bg-tertiary-fixed">
+<span class="material-symbols-outlined text-4xl text-tertiary" style="font-variation-settings: 'FILL' 1;">emergency</span>
+</div>
+<h3 class="font-headline-lg text-headline-md text-on-surface mb-4">Cuidado Emergencia</h3>
+<p class="text-on-surface-variant mb-6">Estamos aquí cuando más nos necesitas. Atención prioritaria para cualquier percance dental.</p>
+<a class="text-tertiary font-bold hover:underline" href="#">Saber más →</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Kids Corner -->
+<section class="py-xl kids-corner-gradient" id="kids-corner">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-white/80 backdrop-blur-md rounded-[3rem] p-md md:p-xl shadow-2xl overflow-hidden relative">
+<div class="absolute top-0 right-0 p-12 opacity-10">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">toys</span>
+</div>
+<div class="grid md:grid-cols-2 gap-xl items-center relative z-10">
+<div class="order-2 md:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-primary-container p-6 rounded-[2rem] aspect-square flex flex-col items-center justify-center text-white text-center transform -rotate-3 hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-4xl mb-2">videogame_asset</span>
+<p class="font-bold">Sala de Juegos</p>
+</div>
+<div class="bg-secondary-container p-6 rounded-[2rem] aspect-square flex flex-col items-center justify-center text-white text-center translate-y-8 rotate-3 hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-4xl mb-2">stars</span>
+<p class="font-bold">Premios Gratis</p>
+</div>
+<div class="bg-tertiary-container p-6 rounded-[2rem] aspect-square flex flex-col items-center justify-center text-white text-center -rotate-6 hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-4xl mb-2">sentiment_very_satisfied</span>
+<p class="font-bold">¡Sin Miedo!</p>
+</div>
+<div class="bg-primary p-6 rounded-[2rem] aspect-square flex flex-col items-center justify-center text-white text-center translate-y-4 rotate-2 hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-4xl mb-2">tv</span>
+<p class="font-bold">Netflix &amp; Chill</p>
+</div>
+</div>
+</div>
+<div class="space-y-md order-1 md:order-2">
+<h2 class="font-display-lg text-display-lg text-primary leading-tight">Kids Corner: ¿Por qué somos diferentes?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                                En Blue Kids, la cita dental es una aventura. Hemos diseñado cada rincón pensando en la comodidad de los más pequeños.
+                            </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<div class="bg-primary-fixed p-1 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-bold text-on-surface">Especialistas en manejo de conducta</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="bg-primary-fixed p-1 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-bold text-on-surface">Ambiente lleno de color y alegría</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="bg-primary-fixed p-1 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-bold text-on-surface">Tratamientos "No-fear" certificados</span>
+</li>
+</ul>
+<button class="chunky-button bg-tertiary-container text-on-tertiary-container px-8 py-4 rounded-full font-headline-md">
+                                Conoce a Nuestros Dentistas
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl bg-surface-container-lowest" id="testimonials">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-display-lg text-headline-lg text-primary">Lo que dicen los padres</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-md">
+<!-- Testimonial 1 -->
+<div class="bg-white p-8 rounded-3xl ambient-shadow relative">
+<div class="absolute -top-4 left-8 text-6xl text-primary/10 font-serif">“</div>
+<p class="text-on-surface-variant italic mb-6">"Mi hija solía llorar solo de pensar en el dentista. Ahora pregunta cuándo le toca ir a Blue Kids para jugar en la sala. ¡Increíble transformación!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">María Rodríguez</p>
+<p class="text-sm text-outline">Mamá de Sofía (6 años)</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white p-8 rounded-3xl ambient-shadow relative">
+<div class="absolute -top-4 left-8 text-6xl text-primary/10 font-serif">“</div>
+<p class="text-on-surface-variant italic mb-6">"La ortodoncia era un tema difícil para mi hijo adolescente, pero aquí lo trataron con tanto respeto y modernidad que está feliz con sus brackets."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Juan Carlos Pérez</p>
+<p class="text-sm text-outline">Papá de Mateo (13 años)</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white p-8 rounded-3xl ambient-shadow relative">
+<div class="absolute -top-4 left-8 text-6xl text-primary/10 font-serif">“</div>
+<p class="text-on-surface-variant italic mb-6">"El servicio de emergencia fue impecable. Mi hijo se cayó en el parque y nos atendieron de inmediato con una dulzura única. Mil gracias."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Elena Martínez</p>
+<p class="text-sm text-outline">Mamá de Lucas (4 años)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Location -->
+<section class="py-xl bg-white overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-xl items-stretch">
+<div class="space-y-lg">
+<div>
+<h2 class="font-display-lg text-headline-lg text-primary mb-4">¿Listos para brillar?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Estamos ubicados en el corazón de la ciudad, con estacionamiento gratuito y acceso fácil.</p>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-primary-container/20 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Dirección</p>
+<p class="text-on-surface-variant">Calle de la Felicidad 123, Ciudad Dental</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-primary-container/20 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary">phone</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Teléfono</p>
+<p class="text-on-surface-variant">+34 900 123 456</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-primary-container/20 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Horario</p>
+<p class="text-on-surface-variant">Lunes - Viernes: 9:00 - 18:00<br/>Sábados: 10:00 - 14:00</p>
+</div>
+</div>
+</div>
+<button class="chunky-button w-full md:w-auto bg-primary text-on-primary px-xl py-4 rounded-full font-headline-md">
+                        Contactar por WhatsApp
+                    </button>
+</div>
+<div class="h-[400px] md:h-auto rounded-[3rem] overflow-hidden shadow-2xl relative min-h-[400px]">
+<div class="absolute inset-0 bg-surface-container-high animate-pulse" id="map-placeholder"></div>
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist 3D isometric map illustration of a city district with soft pastel colors and rounded buildings. The style is modern and kid-friendly, matching the blue and white palette of a dental clinic. High-quality render with soft lighting and professional aesthetic." data-location="Madrid, Spain" onload="document.getElementById('map-placeholder').style.display='none'" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArWzo86cOQbXxy4FFQaiTGMPI3JHPtjswyNSkhNUWNWDmmLobga4ADA3VSU5HwdkBp7DjKzR9rS7pkjoEyIp2tZG-5yBrJwqchnIU18f94E_UHbmmgTFc5OU6aMaBtTrGyE1NnsRuG3KUEArxBclWqoO5YJujO4B-c1AgYAXDbaQzj_aNrXu0BBP29JEEVEgxKcX-ijxBwftuf5s-ahJnRbasRJMLJTwKHesX9YxAR9aOJft_8WyOA-gc5tzOiDpycKKlqQXHgcuJt"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/10">
+<div class="max-w-container-max mx-auto px-gutter py-lg">
+<div class="flex flex-col md:flex-row justify-between items-start gap-lg mb-xl">
+<div class="space-y-4 max-w-xs">
+<img alt="Blue Kids Logo" class="h-16 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa0AwRsYIXTLvRBfTbi1rsh_P10e4yjQ33I-BeDpQ8zsND1dOispTEe5Iav6dEQFnnqfCkSjyWaeBOQ2qkovT_JmD8X8D7Q-PHJm2pqi5jYJjVKWI-gB_IvluxqmUT0AUIwScxzKuqp3GCWoLMX8qRytai42tBaKmgpX5z3dki2BAswx1waeFKldtvKi16dS31WG40eVxXYRRKx4eu5KOHtx1e_P1VFMTB9JjHJmDaEUWOxd4dnJoB43viAXBzVbkTBfLMOX1ncdiS"/>
+<p class="text-on-surface-variant font-body-md">Haciendo que la visita al dentista sea la mejor parte del día de tus hijos.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-xl">
+<div class="space-y-4">
+<h4 class="font-headline-md text-on-surface">Explorar</h4>
+<ul class="space-y-2 text-on-surface-variant">
+<li><a class="hover:text-primary" href="#">Servicios</a></li>
+<li><a class="hover:text-primary" href="#">Nosotros</a></li>
+<li><a class="hover:text-primary" href="#">Kids Corner</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-headline-md text-on-surface">Ayuda</h4>
+<ul class="space-y-2 text-on-surface-variant">
+<li><a class="hover:text-primary" href="#">Emergencias</a></li>
+<li><a class="hover:text-primary" href="#">Preguntas Frecuentes</a></li>
+<li><a class="hover:text-primary" href="#">Cita Online</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-headline-md text-on-surface">Legal</h4>
+<ul class="space-y-2 text-on-surface-variant">
+<li><a class="hover:text-primary" href="#">Privacidad</a></li>
+<li><a class="hover:text-primary" href="#">Términos</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-outline">
+<p>© 2024 Blue Kids Pediatric Dentistry. Making Smiles Bright!</p>
+<div class="flex gap-8">
+<span>Hecho con ❤️ para niños valientes</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and simple animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.squishy-card').forEach(el => {
+                el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body></html>
